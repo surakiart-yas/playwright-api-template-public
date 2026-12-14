@@ -22,16 +22,16 @@
     "verify": "pnpm lint && pnpm type-check && pnpm test"
   },
   "devDependencies": {
-    "@hono/node-server": "^2.0.4",
-    "@playwright/test": "^1.60.0",
+    "@hono/node-server": "^2.1.11",
+    "@playwright/test": "^1.66.0",
     "@types/node": "^25.9.1",
-    "@typescript-eslint/eslint-plugin": "^8.59.4",
-    "@typescript-eslint/parser": "^8.59.4",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "cross-env": "^10.1.0",
-    "eslint": "^10.4.0",
+    "eslint": "^10.16.0",
     "hono": "^4.12.23",
-    "prettier": "^3.8.3",
-    "tsx": "^4.22.3",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   },
   "dependencies": {
